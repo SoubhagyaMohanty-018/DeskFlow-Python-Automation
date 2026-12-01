@@ -26,5 +26,3 @@ DeskFlow-Ticket-Triage-API/
 └── .env.example
 ```
 
-python app.py
-```
